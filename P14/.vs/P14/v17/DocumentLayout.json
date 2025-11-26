@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{255107E9-F0BE-49BD-98C4-E37B09D314B0}|P14\\P14.vcxproj|C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P14\\P14\\P14.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{255107E9-F0BE-49BD-98C4-E37B09D314B0}|P14\\P14.vcxproj|solutionrelative:P14\\P14.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P14.cpp",
+              "DocumentMoniker": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P14\\P14\\P14.cpp",
+              "RelativeDocumentMoniker": "P14\\P14.cpp",
+              "ToolTip": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P14\\P14\\P14.cpp",
+              "RelativeToolTip": "P14\\P14.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-26T13:01:00.014Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

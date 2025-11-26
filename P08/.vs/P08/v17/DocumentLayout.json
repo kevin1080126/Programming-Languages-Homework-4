@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P08\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A14E124-7559-4BFA-9114-D2F0F5D68162}|P08\\P08.vcxproj|C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P08\\P08\\P08.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1A14E124-7559-4BFA-9114-D2F0F5D68162}|P08\\P08.vcxproj|solutionrelative:P08\\P08.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P08.cpp",
+              "DocumentMoniker": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P08\\P08\\P08.cpp",
+              "RelativeDocumentMoniker": "P08\\P08.cpp",
+              "ToolTip": "C:\\Users\\kevin\\OneDrive\\\u684C\u9762\\Programming-Languages-Homework-4\\P08\\P08\\P08.cpp",
+              "RelativeToolTip": "P08\\P08.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-26T12:57:45.505Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
